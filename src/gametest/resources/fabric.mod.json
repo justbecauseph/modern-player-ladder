@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "modern-player-ladder-gametest",
+  "version": "1.0.0",
+  "name": "Modern Player Ladder Game Tests",
+  "environment": "server",
+  "entrypoints": {
+    "fabric-gametest": [
+      "town.lampas.modernplayerladder.gametest.PlayerLadderGameTests"
+    ]
+  }
+}

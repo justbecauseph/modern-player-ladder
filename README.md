@@ -136,6 +136,12 @@ cd modern-player-ladder
 ./gradlew build
 ```
 
+The build runs unit tests and server GameTests, including a two-player check of consent, mounting, pick-up mode, and dismounting. To run that GameTest separately:
+
+```bash
+./gradlew runGameTest
+```
+
 The compiled mod JAR will be located in:
 
 ```text
