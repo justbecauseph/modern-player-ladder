@@ -15,7 +15,7 @@ import town.lampas.modernplayerladder.ladder.PlayerLadderEvents;
 import town.lampas.modernplayerladder.ladder.PlayerLadderState;
 
 public class PlayerLadderGameTests {
-    // The 26.3 GameTest helper supplies connected ServerPlayers; Fabric FakePlayer refuses startRiding.
+    // The 26.4 GameTest helper supplies connected ServerPlayers; Fabric FakePlayer refuses startRiding.
     @SuppressWarnings("removal")
     @GameTest
     public void twoOptedInPlayersCanRideAndDismount(GameTestHelper helper) {
